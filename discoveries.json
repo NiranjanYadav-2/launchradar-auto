@@ -1,5 +1,148 @@
 [
   {
+    "id": "f2bb458b7b103dd9",
+    "title": "Show HN: Universal complaint intake form with a 0-byte back end",
+    "description": "Article URL: https://commentorcomplaint.com/ Comments URL: https://news.ycombinator.com/item?id=50962656 Points: 1 # Comments: 2",
+    "url": "https://commentorcomplaint.com/",
+    "official_website": "https://commentorcomplaint.com/",
+    "source": "Hacker News",
+    "label": "Needs Review",
+    "discovered_at": "2026-12-19T08:57:59.622946+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "6ef7f2f891bb65c0",
+    "title": "Show HN: Measuring AI in stock photo search with two result counts",
+    "description": "Article URL: https://github.com/inoion/synthetic-stock-index Comments URL: https://news.ycombinator.com/item?id=50962740 Points: 2 # Comments: 0",
+    "url": "https://github.com/inoion/synthetic-stock-index",
+    "official_website": "https://github.com/inoion/synthetic-stock-index",
+    "source": "Hacker News",
+    "label": "Developer Projects",
+    "discovered_at": "2026-12-19T08:57:59.622209+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "9ab9d8b0a542ef74",
+    "title": "Show HN: Purgedcv - Python cross-validation for time series without leakage",
+    "description": "Article URL: https://github.com/eslazarev/purged-cross-validation Comments URL: https://news.ycombinator.com/item?id=50962903 Points: 2 # Comments: 1",
+    "url": "https://github.com/eslazarev/purged-cross-validation",
+    "official_website": "https://github.com/eslazarev/purged-cross-validation",
+    "source": "Hacker News",
+    "label": "Developer Projects",
+    "discovered_at": "2026-12-19T08:57:59.620223+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "0d9486a863b15d8c",
+    "title": "Show HN: Control AI agents on your Mac with iPhone",
+    "description": "I had enough of waiting for agents to finish running on my laptop before I head out with my laptop. Got myself a Mac mini and built this to control it with both my Macbook and iPhone on the go. Started initially with screen sharing, then added terminals, the now 2-way audio sync to command Skydive when I'm out. Data transfer is encrypted two ways and on local network only. Use tailscale to connect it from anywhere. Lmk what you think! Comments URL: https://news.ycombinator.com/item?id=50962952 Points: 1 # Comments: 0",
+    "url": "https://www.macremote.io/",
+    "official_website": "",
+    "source": "Hacker News",
+    "label": "AI Tools",
+    "discovered_at": "2026-12-19T08:57:59.619429+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "fd63a82c978992c7",
+    "title": "Purrsuit",
+    "description": "A cozy 3D cat-petting game you can play with friends Discussion | Link",
+    "url": "https://www.producthunt.com/products/purrsuit-2",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "Needs Review",
+    "discovered_at": "2026-12-19T08:57:59.338900+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "c8338e98c88f19d2",
+    "title": "Helix GTM",
+    "description": "Each GTM task as an AI tool Discussion | Link",
+    "url": "https://www.producthunt.com/products/helix-gtm",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "AI Tools",
+    "discovered_at": "2026-12-19T08:57:59.302201+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "e7c0d826d9cc0cd5",
+    "title": "Perplexity for Engineering",
+    "description": "The coding agent that switches models mid-task Discussion | Link",
+    "url": "https://www.producthunt.com/products/perplexity-ai",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "Needs Review",
+    "discovered_at": "2026-12-19T08:57:59.266311+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "cde5cc5a14a1733b",
+    "title": "NeedleVox",
+    "description": "4 MB offline Mac voice input for Vibe Coding Discussion | Link",
+    "url": "https://www.producthunt.com/products/needlevox",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "Needs Review",
+    "discovered_at": "2026-12-19T08:57:59.227315+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "6d3772167cbcc951",
+    "title": "Agentrail",
+    "description": "Analytics, Evals & Gateway for AI Agent Users Discussion | Link",
+    "url": "https://www.producthunt.com/products/agentrail-2",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "AI Tools",
+    "discovered_at": "2026-12-19T08:57:59.188255+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "a5ed8aafd011e72a",
+    "title": "Botato",
+    "description": "Bring your AI agent (Instinct, Hermes etc) to the meeting Discussion | Link",
+    "url": "https://www.producthunt.com/products/botato-2",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "AI Tools",
+    "discovered_at": "2026-12-19T08:57:59.153122+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "6f5e5908f6ba2c3d",
+    "title": "Once UI 3.x",
+    "description": "The design system your AI agent writes, checks and runs Discussion | Link",
+    "url": "https://www.producthunt.com/products/once-ui-for-figma",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "AI Tools",
+    "discovered_at": "2026-12-19T08:57:59.118459+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "d5e817e2abe336f4",
+    "title": "Ginnel",
+    "description": "A taskbar, Start menu and PC keys for your Mac Discussion | Link",
+    "url": "https://www.producthunt.com/products/ginnel",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "Needs Review",
+    "discovered_at": "2026-12-19T08:57:59.082765+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "9485e4897bb097b7",
+    "title": "DeepSeek-V4.1-Flash-1214",
+    "description": "Open-weight 1M-context model with parallel tool execution Discussion | Link",
+    "url": "https://www.producthunt.com/products/deepseek",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "Needs Review",
+    "discovered_at": "2026-12-19T08:57:59.045418+00:00",
+    "status": "needs_review"
+  },
+  {
     "id": "3ffd04496524d369",
     "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
     "description": "Article URL: https://www.fredrin.com Comments URL: https://news.ycombinator.com/item?id=50948678 Points: 3 # Comments: 0",
