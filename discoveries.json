@@ -1,5 +1,93 @@
 [
   {
+    "id": "a4a75d8a96e12043",
+    "title": "Show HN: Deterministic SHA-256 proxy to cut Claude's Cyrillic token tax",
+    "description": "Article URL: https://github.com/uniteonline/claude-ru-bridge Comments URL: https://news.ycombinator.com/item?id=51059018 Points: 1 # Comments: 0",
+    "url": "https://github.com/uniteonline/claude-ru-bridge",
+    "official_website": "https://github.com/uniteonline/claude-ru-bridge",
+    "source": "Hacker News",
+    "label": "Developer Projects",
+    "discovered_at": "2026-12-26T09:33:46.127950+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "1d474614a945662a",
+    "title": "Show HN: SIRM-Studio",
+    "description": "Article URL: https://github.com/RFT-SIRM/SIRM-Studio Comments URL: https://news.ycombinator.com/item?id=51059071 Points: 1 # Comments: 0",
+    "url": "https://github.com/RFT-SIRM/SIRM-Studio",
+    "official_website": "https://github.com/RFT-SIRM/SIRM-Studio",
+    "source": "Hacker News",
+    "label": "Developer Projects",
+    "discovered_at": "2026-12-26T09:33:46.125063+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "b8554f6b64536543",
+    "title": "Flights by The Weather Channel",
+    "description": "Know why your flight is late, not only that it is Discussion | Link",
+    "url": "https://www.producthunt.com/products/the-weather-channel",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "Needs Review",
+    "discovered_at": "2026-12-26T09:33:45.886620+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "818c65689ac920f7",
+    "title": "ThinkRail",
+    "description": "the agentic IDE that gets better every time you use it Discussion | Link",
+    "url": "https://www.producthunt.com/products/thinkrail",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "Needs Review",
+    "discovered_at": "2026-12-26T09:33:45.845577+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "62801524708e495a",
+    "title": "Figma for ChatGPT",
+    "description": "Design, spec and hand off to code without leaving ChatGPT Discussion | Link",
+    "url": "https://www.producthunt.com/products/figma",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "AI Tools",
+    "discovered_at": "2026-12-26T09:33:45.807899+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "a4fee1125fea1b5f",
+    "title": "SolidCraft",
+    "description": "Open-source 3D CAD for you and your coding agent Discussion | Link",
+    "url": "https://www.producthunt.com/products/solidcraft",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "Needs Review",
+    "discovered_at": "2026-12-26T09:33:45.770247+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "754fe029e22b6ea7",
+    "title": "Google Stitch Skills",
+    "description": "Give AI coding agents the power of Google Stitch Discussion | Link",
+    "url": "https://www.producthunt.com/products/stitch-by-google",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "Needs Review",
+    "discovered_at": "2026-12-26T09:33:45.734488+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "9f7995a3750152a7",
+    "title": "Second Brain for AI 4.2",
+    "description": "One open-source memory for Claude, ChatGPT and Cursor Discussion | Link",
+    "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "AI Tools",
+    "discovered_at": "2026-12-26T09:33:45.699523+00:00",
+    "status": "needs_review"
+  },
+  {
     "id": "8256b52930e2b9d5",
     "title": "Show HN: DataFluxor – SEO, Etsy research and scraping tools with an MCP server",
     "description": "Article URL: https://datafluxor.com Comments URL: https://news.ycombinator.com/item?id=51047734 Points: 1 # Comments: 0",
