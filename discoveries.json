@@ -1,5 +1,137 @@
 [
   {
+    "id": "41dbf45651794382",
+    "title": "Show HN: Ember,co-op survival game where you are a flame and tender the campfire",
+    "description": "Article URL: https://xmas2026.camplight.net/ember/ Comments URL: https://news.ycombinator.com/item?id=51085215 Points: 1 # Comments: 0",
+    "url": "https://xmas2026.camplight.net/ember",
+    "official_website": "https://xmas2026.camplight.net/ember",
+    "source": "Hacker News",
+    "label": "Needs Review",
+    "discovered_at": "2026-12-28T10:59:14.110530+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "d8f97df65befef33",
+    "title": "Show HN: DiodeBug – Open-source AI reviewer for PCB schematics",
+    "description": "I have made this tool to help finding bugs on schematics. It started as a tool for myself when I realized that the netlist is good for being processed by LLMs - especially when it works with component datasheets retrival. I have improved DiodeBug by benchmarking it vs real circuits engineer-verified. There's also a web version with a free review for a quick test https://diodebug.com/ Current known limitations: - some findings can appear multiple times - there are some false positives in review's findings - the reviews of the web version are queued one after the other for all the users. Comments URL: https://news.ycombinator.com/item?id=51085231 Points: 1 # Comments: 0",
+    "url": "https://github.com/giulioea/DiodeBug-core",
+    "official_website": "https://diodebug.com/",
+    "source": "Hacker News",
+    "label": "AI Tools",
+    "discovered_at": "2026-12-28T10:59:14.109415+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "44c29e2466a229c3",
+    "title": "Show HN: Poldrix – Self-hosted open-source data platform (AGPL-3.0)",
+    "description": "Article URL: https://github.com/poldrix-org/poldrix Comments URL: https://news.ycombinator.com/item?id=51085264 Points: 1 # Comments: 0",
+    "url": "https://github.com/poldrix-org/poldrix",
+    "official_website": "https://github.com/poldrix-org/poldrix",
+    "source": "Hacker News",
+    "label": "Developer Projects",
+    "discovered_at": "2026-12-28T10:59:14.107214+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "fe2192435b1cb3ed",
+    "title": "Show HN: Dunyan – Offline crypto disguised as Chinese fortune-telling",
+    "description": "Article URL: https://github.com/Zq1641/dunyan Comments URL: https://news.ycombinator.com/item?id=51085430 Points: 1 # Comments: 0",
+    "url": "https://github.com/Zq1641/dunyan",
+    "official_website": "https://github.com/Zq1641/dunyan",
+    "source": "Hacker News",
+    "label": "Developer Projects",
+    "discovered_at": "2026-12-28T10:59:14.102571+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "224b6ccb2ca4a1e6",
+    "title": "visiongrep",
+    "description": "grep for images, built for AI agents Discussion | Link",
+    "url": "https://www.producthunt.com/products/visiongrep",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "AI Tools",
+    "discovered_at": "2026-12-28T10:59:11.905983+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "e8dee78d9347c386",
+    "title": "Conjuro",
+    "description": "Client calls to tasks to invoices, nothing goes unbilled Discussion | Link",
+    "url": "https://www.producthunt.com/products/conjuro",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "Needs Review",
+    "discovered_at": "2026-12-28T10:59:11.881698+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "90b9f059f5fc2114",
+    "title": "AI Engineering from Scratch",
+    "description": "From neural nets to production AI in 542 free lessons Discussion | Link",
+    "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "Needs Review",
+    "discovered_at": "2026-12-28T10:59:11.858680+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "633bca5ee2312cc0",
+    "title": "Grind",
+    "description": "A macOS app for managing your beats and loops Discussion | Link",
+    "url": "https://www.producthunt.com/products/grind-4",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "Needs Review",
+    "discovered_at": "2026-12-28T10:59:11.834863+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "cd6b746aa86e3d0c",
+    "title": "AIWriteBook",
+    "description": "Write, edit, format and distribute books in your voice Discussion | Link",
+    "url": "https://www.producthunt.com/products/aiwritebook",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "Needs Review",
+    "discovered_at": "2026-12-28T10:59:11.809096+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "352a8b102f8a4653",
+    "title": "NotClass",
+    "description": "A whiteboard with an AI teacher that won’t think for you Discussion | Link",
+    "url": "https://www.producthunt.com/products/notclass",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "Needs Review",
+    "discovered_at": "2026-12-28T10:59:11.779127+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "4a3fe1ef1dbe543e",
+    "title": "World Model for Agentic Commerce",
+    "description": "Stress-test your store checkout with AI agents before launch Discussion | Link",
+    "url": "https://www.producthunt.com/products/gordon-world-model",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "AI Tools",
+    "discovered_at": "2026-12-28T10:59:11.751724+00:00",
+    "status": "needs_review"
+  },
+  {
+    "id": "c948f0d665c7a350",
+    "title": "ZigZag",
+    "description": "Modern tools for machine embroidery Discussion | Link",
+    "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
+    "official_website": "",
+    "source": "Product Hunt",
+    "label": "Needs Review",
+    "discovered_at": "2026-12-28T10:59:11.723800+00:00",
+    "status": "needs_review"
+  },
+  {
     "id": "443dc1c008dc2f8c",
     "title": "Show HN: RoboticsLab – Interactive 3D microcontroller workbench in WebGL",
     "description": "Article URL: https://roboticslab.work/ Comments URL: https://news.ycombinator.com/item?id=51071947 Points: 1 # Comments: 0",
